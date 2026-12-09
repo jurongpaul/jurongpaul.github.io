@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TokenHub | Multi-model AI gateway | ZBAOTECH</title>
+  <meta name="description" content="Access Claude, GPT, AWS Bedrock, DeepSeek, GLM and Kimi through TokenHub, ZBAOTECH's enterprise gateway for model routing, failover and unified billing.">
+  <meta name="theme-color" content="#05070d">
+  <link rel="canonical" href="https://www.zbaotech.com/tokenhub/">
+  <link rel="alternate" hreflang="en" href="https://www.zbaotech.com/tokenhub/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://www.zbaotech.com/zh/tokenhub/">
+  <link rel="alternate" hreflang="x-default" href="https://www.zbaotech.com/tokenhub/">
+  <link rel="icon" href="/assets/brand.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/tokenhub.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="/" class="brand" aria-label="ZBAOTECH home"><img src="/assets/brand.svg" alt="" width="28" height="28">ZBAOTECH</a>
+      <nav class="nav-links" id="links" aria-label="Services">
+        <a href="/#ai-consulting">Consultation</a>
+        <a href="/#agent-development">Development</a>
+        <a href="/#model-access" aria-current="true">Model</a>
+        <a href="/#deployment">Deployment</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="/zh/tokenhub/" class="lang-link" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
+        <button class="menu-btn" id="menu" type="button" aria-label="Menu" aria-controls="links" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="wrap hero">
+      <div>
+        <p class="eyebrow">TokenHub</p>
+        <h1>One API for <span class="grad">leading AI models</span></h1>
+        <p class="lead">Connect your applications and agents to Claude, GPT, AWS Bedrock, DeepSeek, GLM and Kimi. TokenHub routes requests across providers, handles failover and consolidates usage and billing.</p>
+        <div class="actions">
+          <a href="#trial" class="btn btn-primary">Request free trial credits</a>
+          <a href="#models" class="btn btn-ghost">Explore models</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <figcaption>How a request flows</figcaption>
+        <div class="api-source"><strong>Your workloads</strong><span>Apps · Agents · Internal tools · Data pipelines</span></div>
+        <span class="connector" aria-hidden="true"></span>
+        <div class="api-gateway"><strong>TokenHub Gateway</strong><span>OpenAI- and Anthropic-compatible API</span></div>
+        <span class="connector" aria-hidden="true"></span>
+        <ul class="model-list" aria-label="Model providers and services">
+          <li>Claude</li><li>GPT</li><li>AWS Bedrock</li><li>DeepSeek</li><li>GLM</li><li>Kimi</li>
+        </ul>
+      </figure>
+    </section>
+
+    <nav class="wrap product-nav" aria-label="TokenHub">
+      <a href="#models">Models</a>
+      <a href="#capabilities">Capabilities</a>
+      <a href="#plans">Plans</a>
+    </nav>
+
+    <section class="band" id="overview">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>One integration across providers</h2>
+          <p>Point your existing OpenAI or Anthropic SDK at TokenHub by changing the <code>base_url</code>. Manage authentication, rate limits, quotas, usage audits and billing in one place.</p>
+        </div>
+        <div class="grid grid-4">
+          <article class="panel"><h3>Less integration work</h3><p>Replace separate SDK configurations, authentication setups and billing workflows with one gateway.</p></article>
+          <article class="panel"><h3>More ways to connect</h3><p>Regional entry points and multiple upstream connections help manage network and regional availability issues.</p></article>
+          <article class="panel"><h3>Automatic failover</h3><p>Shift requests to healthy channels when an upstream provider is rate-limited or unavailable.</p></article>
+          <article class="panel"><h3>Manage token spend</h3><p>Route requests by task and track usage by project to understand and manage costs.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="models">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Models for different workloads</h2>
+          <p>Access international and Chinese models through the same gateway. Additional open-source and commercial models can be integrated on request.</p>
+        </div>
+        <div class="table-scroll">
+          <table aria-label="TokenHub models">
+            <thead><tr><th scope="col">Model or service</th><th scope="col">Profile</th><th scope="col">Typical workloads</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Claude</th><td>International · Flagship</td><td>Code generation, agents and long-document analysis</td></tr>
+              <tr><th scope="row">AWS Bedrock</th><td>International · Enterprise cloud</td><td>Workloads with strict compliance requirements or a requirement to use a cloud-provider channel</td></tr>
+              <tr><th scope="row">GPT</th><td>International · General purpose</td><td>Conversational, multimodal and tool-calling workloads</td></tr>
+              <tr><th scope="row">DeepSeek</th><td>China · Cost-efficient</td><td>Reasoning, code and high-volume text processing</td></tr>
+              <tr><th scope="row">GLM (Zhipu AI)</th><td>China · General purpose</td><td>Chinese-language understanding, knowledge Q&amp;A and agents</td></tr>
+              <tr><th scope="row">Kimi (Moonshot AI)</th><td>China · Long context</td><td>Long-document reading, research synthesis and search-augmented tasks</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note">Available versions depend on the platform’s current model list.</p>
+      </div>
+    </section>
+
+    <section class="band" id="capabilities">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Global routing</p>
+          <h2>Route traffic around upstream disruptions</h2>
+        </div>
+        <div class="grid grid-4">
+          <article class="panel"><h3>Regional entry points</h3><p>Choose an entry point based on user location and connection quality to reduce time to first token.</p></article>
+          <article class="panel"><h3>Load balancing</h3><p>Split traffic across channels for the same model based on live success rates and latency.</p></article>
+          <article class="panel"><h3>Channel failover</h3><p>Take unhealthy or rate-limited channels out of rotation and switch traffic to healthy ones automatically.</p></article>
+          <article class="panel"><h3>Cross-model fallback</h3><p>Configure a fallback policy that selects a comparable model when the primary one is unavailable.</p></article>
+        </div>
+        <div class="footprint">
+          <h3>Illustrative regions</h3>
+          <ul class="regions"><li>North America</li><li>Europe</li><li>Singapore</li><li>Hong Kong</li><li>Mainland China</li><li>Tokyo</li></ul>
+          <p class="note">Actual deployment regions are specified in the service documentation.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="routing">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Task-based model selection</p>
+          <h2>Use the right model for each request</h2>
+        </div>
+        <ol class="grid grid-4 steps">
+          <li class="panel"><h3>Receive</h3><p>Accept text, images, files and tool calls in a common request format.</p></li>
+          <li class="panel"><h3>Identify</h3><p>Classify the request by complexity, context length, language and modality.</p></li>
+          <li class="panel"><h3>Route</h3><p>Select a model based on your policy for quality, latency and cost.</p></li>
+          <li class="panel"><h3>Return</h3><p>Normalise responses to a standard format with support for streaming.</p></li>
+        </ol>
+        <div class="routing-examples">
+          <h3>Example routing policies</h3>
+          <dl class="grid grid-2">
+            <div><dt>Complex coding and agent tasks</dt><dd>Prioritise a flagship model such as Claude.</dd></div>
+            <div><dt>High-volume summaries, classification and extraction</dt><dd>Prioritise a cost-efficient model such as DeepSeek.</dd></div>
+            <div><dt>Very long documents</dt><dd>Use a long-context model such as Kimi.</dd></div>
+            <div><dt>Enterprise workloads with strict compliance requirements</dt><dd>Use the AWS Bedrock enterprise cloud channel.</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="reliability">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Reliability for production workloads</h2>
+          <p>Active gateways in multiple regions, redundant upstream channels and round-the-clock monitoring and on-call coverage.</p>
+        </div>
+        <div class="grid grid-3">
+          <article class="panel"><h3>Continuous health checks</h3><p>Monitor success rates, latency and rate limits, and automatically take unhealthy channels out of rotation.</p></article>
+          <article class="panel"><h3>Request-level tracing</h3><p>Trace each request’s model, channel, latency, token use and error details.</p></article>
+          <article class="panel"><h3>Reserved capacity</h3><p>Enterprise customers can reserve concurrency and quotas for predictable capacity at peak times.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="cost">
+      <div class="wrap">
+        <div class="section-head"><h2>More control over cost and billing</h2></div>
+        <div class="table-scroll">
+          <table aria-label="Direct provider integration compared with TokenHub">
+            <thead><tr><th scope="col">Area</th><th scope="col">Direct integration</th><th scope="col">TokenHub</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Integration</th><td>Separate integration and maintenance for each provider</td><td>One compatible API across providers</td></tr>
+              <tr><th scope="row">Pricing</th><td>Each provider’s rates</td><td>Pricing based on the chosen plan and usage</td></tr>
+              <tr><th scope="row">Model selection</th><td>Your team builds and maintains selection logic</td><td>Route simpler tasks to lower-cost models based on your policy</td></tr>
+              <tr><th scope="row">Billing</th><td>Separate bills, potentially in several currencies</td><td>Consolidated billing in CNY or USD with a project-level breakdown</td></tr>
+              <tr><th scope="row">Disruptions</th><td>Your team configures its own redundancy</td><td>Automatic channel failover and configurable model fallback</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note">For example, you could route 60% of simpler tasks to a lower-cost model. Actual savings depend on your workload and measured usage.</p>
+      </div>
+    </section>
+
+    <section class="band" id="team">
+      <div class="wrap">
+        <div class="section-head"><h2>The team behind TokenHub</h2></div>
+        <div class="grid grid-2">
+          <article class="panel">
+            <h3>Liu Mingshuo <span lang="zh-Hans">（刘明烁）</span></h3>
+            <p class="role">Founder of TokenHub</p>
+            <p>Spent 10 years at Baidu and led AI algorithms for Fengchao, Baidu’s search advertising system. His work focused on high concurrency, low latency and cost optimisation in large-scale online systems.</p>
+          </article>
+          <article class="panel">
+            <h3>Engineering focus</h3>
+            <ul><li>Large-scale distributed systems</li><li>Model evaluation, routing and inference optimisation</li><li>Cross-border networking, multi-region deployment and site reliability engineering</li><li>Data security and compliance</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="plans">
+      <div class="wrap">
+        <div class="section-head"><h2>Choose a plan for your workload</h2></div>
+        <div class="grid grid-3">
+          <article class="panel">
+            <h3>Pay as you go</h3><p class="fit">For trials and smaller workloads</p>
+            <ul><li>Pay for the tokens you use</li><li>Prepay and track your balance in real time</li><li>Call the models available on the platform</li></ul>
+          </article>
+          <article class="panel featured">
+            <h3>Enterprise plan</h3><p class="fit">For steady monthly usage</p>
+            <ul><li>Volume pricing with a monthly usage commitment</li><li>Dedicated concurrency and quotas</li><li>Dedicated technical and billing support</li></ul>
+          </article>
+          <article class="panel">
+            <h3>Private deployment or dedicated connectivity</h3><p class="fit">For large organisations and compliance-sensitive workloads</p>
+            <ul><li>Independently deployed gateway or dedicated channel</li><li>Custom routing and data policies</li><li>Contractual service-level agreement (SLA)</li></ul>
+          </article>
+        </div>
+        <p class="note">Pricing, discounts and service commitments are subject to the signed service agreement.</p>
+      </div>
+    </section>
+
+    <section class="band" id="trial">
+      <div class="wrap">
+        <div class="closing">
+          <p class="eyebrow">TokenHub trial</p>
+          <h2>Test TokenHub with your own workload</h2>
+          <p>Request free trial credits to evaluate model quality, latency and token costs using your actual traffic.</p>
+          <div class="actions"><a class="btn btn-primary" href="mailto:info@zbaotech.com?subject=TokenHub%20trial%20credit%20request">Email us for trial credits</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="wrap">
+      <a href="/">ZBAOTECH PTE. LTD.</a>
+      <a href="mailto:info@zbaotech.com">info@zbaotech.com</a>
+      <a href="/zh/tokenhub/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
+    </div>
+  </footer>
+  <script src="/assets/service-nav.js"></script>
+</body>
+</html>
