@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZBAOTECH PTE. LTD.｜新加坡 AI 咨询与智能体开发</title>
+<meta name="description" content="ZBAOTECH 是一家位于新加坡的 AI 公司，提供 AI 咨询以及智能体的设计、开发和部署服务。">
+<meta name="theme-color" content="#05070d">
+<link rel="icon" href="/assets/brand.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="canonical" href="https://www.zbaotech.com/zh/">
+<link rel="alternate" hreflang="en" href="https://www.zbaotech.com/">
+<link rel="alternate" hreflang="zh-Hans" href="https://www.zbaotech.com/zh/">
+<link rel="alternate" hreflang="x-default" href="https://www.zbaotech.com/">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/home.css">
+<link rel="stylesheet" href="/assets/subscription.css">
+<link rel="stylesheet" href="/assets/mac-mini.css">
+<noscript><style>#boot,.menu-btn{display:none}[data-fx]{opacity:1;transform:none;filter:none}.lz path{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+<a href="#top" class="skip-link">跳至正文</a>
+<div class="aurora"><i></i><i></i></div>
+<div id="glow"></div>
+<div id="progress"></div>
+
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3ee6ff"/><stop offset="1" stop-color="#8b5cff"/></linearGradient><linearGradient id="lgm" gradientUnits="userSpaceOnUse" x1="50" y1="24" x2="14" y2="40"><stop offset="0" stop-color="#2a8fd6"/><stop offset="1" stop-color="#6a48d8"/></linearGradient></defs>
+</svg>
+
+<div id="boot">
+  <div class="boot-inner">
+    <svg viewBox="0 0 64 64" aria-hidden="true"><g class="lz"><path d="M20 12 H52 V24 H12 V20 Z" fill="#3ee6ff"/><path d="M36 24 H52 L28 40 H12 Z" fill="url(#lgm)"/><path d="M12 40 H52 V44 L44 52 H12 Z" fill="#8b5cff"/></g></svg>
+    <div class="boot-name">ZBAO<span class="grad">TECH</span></div>
+    <div id="bootLog"></div>
+    <div class="boot-bar"><i id="bootBar"></i></div>
+    <div id="bootPct" class="num">000%</div>
+  </div>
+</div>
+
+<div id="topbar">
+  <div class="announce"><span class="msg">面向企业工作流程的 AI 智能体开发<span class="hide-m"> · 从构想到上线</span></span><a href="#architecture">了解智能体如何工作 →</a></div>
+  <nav id="nav" aria-label="业务服务">
+    <div class="wrap">
+      <a href="#top" class="logo" aria-label="ZBAOTECH 首页">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><g class="lz"><path d="M20 12 H52 V24 H12 V20 Z" fill="#3ee6ff"/><path d="M36 24 H52 L28 40 H12 Z" fill="url(#lgm)"/><path d="M12 40 H52 V44 L44 52 H12 Z" fill="#8b5cff"/></g></svg>
+        <span>ZBAO<span class="grad">TECH</span><span id="current-service" class="current-service" aria-hidden="true" hidden></span></span>
+      </a>
+      <div class="nav-links" id="links">
+        <a href="#ai-consulting">咨询</a>
+        <a href="#agent-development">开发</a>
+        <a href="#model-access">模型</a>
+        <a href="#deployment">部署</a>
+      </div>
+      <div class="nav-actions">
+        <a href="/" class="lang-link" hreflang="en" lang="en" id="language-link">English</a>
+        <a href="#contact" class="btn btn-primary">预约咨询</a>
+        <button class="menu-btn" id="menu" type="button" aria-label="导航菜单" aria-controls="links" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </nav>
+</div>
+
+<div id="dots" aria-label="页面章节导航">
+  <span class="sig" id="sig"></span>
+  <a href="#top"><span>首页</span></a>
+  <a href="#services"><span>服务</span></a>
+  <a href="#ai-consulting"><span>咨询</span></a>
+  <a href="#agent-development"><span>开发</span></a>
+  <a href="#architecture"><span>架构</span></a>
+  <a href="#model-access"><span>模型</span></a>
+  <a href="#deployment"><span>部署</span></a>
+  <a href="#mac-mini"><span>Mac mini</span></a>
+  <a href="#contact"><span>联系</span></a>
+</div>
+
+<main id="fp">
+
+<header class="fp-sec hero" id="top" data-name="首页">
+  <canvas id="net"></canvas>
+  <div class="scan"></div>
+  <div class="wrap hero-grid">
+    <div>
+      <div class="tag label" data-fx><span class="dot"></span><span data-scramble>AI 咨询与智能体开发 · 新加坡</span></div>
+      <h1 data-fx>用 <span class="grad">AI 智能体</span>改进企业工作流程</h1>
+      <p class="lead" data-fx>ZBAOTECH 帮助企业制定 AI 策略，设计能规划、执行和协作的智能体，让改进融入日常流程，成效可衡量。</p>
+      <div class="cta" data-fx>
+        <a href="#services" class="btn btn-primary">查看服务 ↓</a>
+        <a href="#contact" class="btn btn-ghost">联系 →</a>
+      </div>
+    </div>
+    <div class="term-wrap" data-fx aria-hidden="true">
+      <span class="corner c1"></span><span class="corner c2"></span><span class="corner c3"></span><span class="corner c4"></span>
+      <div class="term">
+        <div class="term-bar"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i>&nbsp;&nbsp;zbao-agent · 运行示例<span class="live"><span class="dot"></span>示例</span></div>
+        <div class="term-body" id="term"></div>
+      </div>
+    </div>
+  </div>
+  <a class="scroll-cue" href="#services">查看服务<i></i></a>
+  <div class="hero-bottom">
+    <div class="marquee" aria-hidden="true">
+      <div class="track" id="track">
+        <span>AI 策略</span><span>自主智能体</span><span>多智能体系统</span><span>大模型集成</span><span>RAG</span><span>工作流自动化</span><span>可解释 AI</span><span>AI 治理</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="fp-sec" id="services" aria-labelledby="services-title" tabindex="-1">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="services-title" data-fx>服务</h2>
+      <p class="sub" data-fx>查看四项服务，选择您希望开始的方向。</p>
+    </div>
+    <div class="cards">
+      <div data-fx><div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg></div>
+        <h3>咨询</h3>
+        <p>为管理团队提供切实可行的 AI 落地建议。</p>
+        <ul><li>AI 就绪度与机会评估</li><li>战略与实施路线图</li><li>场景优先级与投资回报</li></ul>
+        <a href="#ai-consulting" class="arrow-link">查看咨询 →</a>
+      </div></div>
+      <div data-fx><div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24"><rect x="4" y="7" width="16" height="12" rx="3"/><path d="M12 3v4M9 12h.01M15 12h.01M9 16h6M2 12v3M22 12v3"/></svg></div>
+        <h3>开发</h3>
+        <p>定制会推理、调用工具并完成多步任务的智能体。</p>
+        <ul><li>自主智能体与多智能体系统</li><li>工具、API 与工作流集成</li><li>评估与监控</li></ul>
+        <a href="#agent-development" class="arrow-link">查看开发 →</a>
+      </div></div>
+      <div data-fx><div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg></div>
+        <h3>模型</h3>
+        <p>通过同一个企业级网关，让您的应用接入主流大模型。</p>
+        <ul><li>兼容 OpenAI 与 Anthropic API</li><li>智能路由与故障自动切换</li><li>统一用量追踪与计费</li></ul>
+        <a href="#model-access" class="arrow-link">查看模型服务 →</a>
+      </div></div>
+      <div data-fx><div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <h3>部署</h3>
+        <p>安全部署 AI，并帮助您的团队掌握使用方法。</p>
+        <ul><li>云端或本地部署</li><li>现有系统集成</li><li>团队培训与 AI 素养</li></ul>
+        <a href="#deployment" class="arrow-link">查看部署 →</a>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<section class="fp-sec" id="ai-consulting" aria-labelledby="ai-consulting-title" tabindex="-1" data-service="ai-consulting">
+  <div class="wrap">
+    <div class="head center">
+      <div class="eyebrow label" data-fx><span data-scramble>AI 探索工作坊</span></div>
+      <h2 id="ai-consulting-title" data-fx>咨询</h2>
+      <p class="sub" data-fx>评估您的团队是否具备应用 AI 的条件，并明确哪些机会值得优先投入。可从探索工作坊开始，一起梳理业务流程、数据和目标。</p>
+    </div>
+    <div class="steps" id="process">
+      <span class="pulse-dot"></span>
+      <div class="step" data-fx><div class="step-num num">01</div><h4>探索</h4><p>了解业务目标、现有流程和团队需求。</p></div>
+      <div class="step" data-fx><div class="step-num num">02</div><h4>评估</h4><p>梳理现有系统、可用数据和 AI 就绪度。</p></div>
+      <div class="step" data-fx><div class="step-num num">03</div><h4>排优先级</h4><p>比较各个机会的业务价值、投入与预期回报。</p></div>
+      <div class="step" data-fx><div class="step-num num">04</div><h4>制定计划</h4><p>确定首个项目、成功指标和实施路线图。</p></div>
+    </div>
+    <div class="cta section-actions" data-fx>
+      <a href="#contact" class="btn btn-ghost" data-topic="ai-consulting">讨论 AI 实施路线图 <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="fp-sec" id="agent-development" aria-labelledby="agent-development-title" tabindex="-1" data-service="agent-development">
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow label" data-fx><span data-scramble>行业应用示例</span></div>
+      <div class="service-heading" data-fx>
+        <h2 id="agent-development-title">开发</h2>
+        <a href="#architecture" class="arrow-link">查看智能体架构 <span aria-hidden="true">→</span></a>
+      </div>
+      <p class="sub" data-fx>我们为您的业务设计和开发智能体，让它能规划任务、调用工具并跨系统执行。先用概念验证确认可行性，再按生产要求测试和改进。</p>
+    </div>
+    <div class="uc" id="usecases" data-fx>
+      <div class="seg" id="tabs"><span class="ind" id="ind"></span></div>
+      <div class="uc-panel"><div class="uc-body" id="ucBody"></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="fp-sec" id="architecture" aria-labelledby="architecture-title" tabindex="-1" data-service="agent-development">
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow label" data-fx><span data-scramble>开发 · 智能体架构</span></div>
+      <h2 id="architecture-title" data-fx>智能体如何<span class="grad">思考与行动</span></h2>
+      <p class="sub" data-fx>面向生产环境的智能体可以制定计划、调用工具、记住上下文，并在安全规则内工作，每一步都可追溯。</p>
+    </div>
+    <div class="arch" data-fx>
+      <div class="arch-viewport" tabindex="0">
+        <svg class="arch-svg" viewBox="0 0 1000 400" id="archSvg" role="img" aria-label="AI 智能体架构图">
+          <defs>
+            <linearGradient id="eg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3ee6ff"/><stop offset="1" stop-color="#8b5cff"/></linearGradient>
+          </defs>
+          <g id="edges"></g>
+          <g id="pkts"></g>
+          <g id="nodes"></g>
+        </svg>
+      </div>
+      <div class="arch-info">
+        <div id="archBody"></div>
+        <div class="arch-hint">选择节点查看详情。<span>可左右滑动查看所有节点。</span></div>
+      </div>
+    </div>
+    <div class="cta section-actions" data-fx>
+      <a href="#contact" class="btn btn-ghost" data-topic="agent-development">讨论智能体开发项目 <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="fp-sec" id="model-access" data-service="model-access" aria-labelledby="model-access-title" tabindex="-1">
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow label" data-fx><span>TokenHub</span></div>
+      <h2 id="model-access-title" data-fx>模型</h2>
+      <p class="sub" data-fx>TokenHub 通过同一个 API 接入 Claude、GPT、AWS Bedrock 和 DeepSeek 等模型，并提供跨供应商路由、用量追踪与统一计费。</p>
+    </div>
+    <div class="engage">
+      <div class="eng" data-fx><h3>统一 API</h3><p>通过兼容 OpenAI 或 Anthropic 的接口接入现有应用。</p></div>
+      <div class="eng" data-fx><h3>路由与故障切换</h3><p>按任务选择模型，上游通道异常时切换到可用通道。</p></div>
+      <div class="eng" data-fx><h3>用量与账单</h3><p>追踪 Token 用量，集中管理各模型供应商的账单。</p></div>
+    </div>
+    <div class="cta section-actions" data-fx>
+      <a href="/zh/tokenhub/" class="btn btn-primary">了解 TokenHub →</a>
+      <a href="/zh/tokenhub/#trial" class="btn btn-ghost">申请测试额度</a>
+    </div>
+  </div>
+</section>
+
+<section class="fp-sec" id="deployment" aria-labelledby="deployment-title" tabindex="-1" data-service="deployment">
+  <div class="wrap why">
+    <div>
+      <div class="eyebrow label" data-fx><span data-scramble>生产上线准备</span></div>
+      <h2 id="deployment-title" data-fx>部署</h2>
+      <p class="sub" data-fx>将 AI 解决方案部署到云端或本地，与现有系统集成，并帮助业务和运营团队掌握使用与维护方法。</p>
+      <div class="feat-grid" id="trust">
+        <div class="feat-item" data-fx><div class="ic"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div><h3>部署到您的环境</h3><p>根据现有基础设施、业务系统和数据要求制定上线方案。</p></div>
+        <div class="feat-item" data-fx><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/></svg></div><h3>建立监控与评估</h3><p>让运营团队及时了解表现、复核结果并排查问题。</p></div>
+        <div class="feat-item" data-fx><div class="ic"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0 1 12 0M16 11l2 2 4-4"/></svg></div><h3>培训与交接</h3><p>帮助业务团队适应新的工作流程，并向运营团队交接使用与维护方法。</p></div>
+        <div class="feat-item" data-fx><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></div><h3>人工监督</h3><p>重要操作设置人工审批。</p></div>
+      </div>
+      <div class="cta section-actions" data-fx>
+        <a href="#mac-mini" class="btn btn-primary">Mac mini 订阅 <span aria-hidden="true">→</span></a>
+        <a href="#contact" class="btn btn-ghost" data-topic="deployment">讨论部署需求</a>
+      </div>
+    </div>
+    <div class="orb-box" data-fx>
+      <canvas id="orb"></canvas>
+      <div class="ring"><span class="node"></span></div>
+      <div class="ring r2"><span class="node"></span></div>
+      <span class="orb-label" style="top:3%;left:0"><b>集成</b></span>
+      <span class="orb-label" style="top:3%;right:0"><b>监控</b></span>
+      <span class="orb-label" style="bottom:3%;left:0"><b>培训</b></span>
+      <span class="orb-label" style="bottom:3%;right:0"><b>监督</b></span>
+    </div>
+  </div>
+</section>
+
+<section class="fp-sec mac-mini" id="mac-mini" data-service="deployment" aria-labelledby="mac-mini-title" tabindex="-1">
+<div class="mac-scroll" id="mac-mini-scroll" role="region" aria-labelledby="mac-mini-title" tabindex="0">
+  <section class="mac-hero">
+    <div class="wrap mac-hero-grid">
+      <div class="mac-hero-copy">
+        <a class="eyebrow label" href="#deployment" data-fx>部署</a>
+        <h2 id="mac-mini-title" data-fx>Mac mini <span class="grad">订阅</span></h2>
+        <p class="sub" data-fx>租用托管在新加坡的独享 Mac mini M6，配本地家庭宽带和 Claude Ultra。用电脑、手机或平板上的 UU 远程即可连接。</p>
+        <p class="mac-hero-price num" data-fx>人民币 3,700 元 / 月</p>
+        <div class="subscription-actions" data-fx>
+          <a href="#plans" class="btn btn-primary">查看 Ultra 套餐 <span aria-hidden="true">↓</span></a>
+          <a href="#remote-access" class="btn btn-ghost">了解远程连接</a>
+        </div>
+      </div>
+      <figure class="mac-demo mac-workspace" data-mac-demo data-view="workspace" data-fx>
+        <div class="mac-workspace-top">
+          <strong><i aria-hidden="true"></i>远程工作台</strong>
+          <span class="mac-host"><i aria-hidden="true"></i>演示已连接</span>
+        </div>
+        <div class="mac-demo-controls" role="group" aria-label="演示视图" hidden>
+          <button type="button" data-view="workspace" aria-pressed="true" aria-controls="mac-demo-desktop">工作台</button>
+          <button type="button" data-view="chat" aria-pressed="false" aria-controls="mac-demo-chat">Claude 对话</button>
+          <button type="button" data-view="code" aria-pressed="false" aria-controls="mac-demo-code">Claude Code</button>
+        </div>
+        <div class="mac-demo-screen" id="mac-demo-desktop">
+          <div class="mac-demo-view mac-chat" id="mac-demo-chat">
+            <div class="mac-pane-title"><strong>Claude 对话</strong><span>Ultra</span></div>
+            <div class="mac-chat-content">
+              <p class="mac-chat-request">给库存查询加一层缓存，并测试缓存过期后的行为。</p>
+              <div class="mac-chat-reply">
+                <p>已为每个商品添加短时缓存，并补上缓存过期的测试。</p>
+                <code>inventoryCache.set(sku, stock, 120)</code>
+                <span class="mac-chat-result">已添加缓存与过期测试</span>
+              </div>
+            </div>
+          </div>
+          <div class="mac-demo-view mac-console" id="mac-demo-code">
+            <div class="mac-pane-title"><strong>Claude Code</strong><span>库存项目</span></div>
+            <div class="mac-console-content">
+              <code class="mac-console-command">~/inventory <b>$ claude</b></code>
+              <ol class="mac-console-log" role="list">
+                <li>读取库存查询</li>
+                <li>更新缓存与测试</li>
+                <li>运行库存测试…</li>
+                <li>8 项测试全部通过 <i aria-hidden="true"></i></li>
+              </ol>
+            </div>
+          </div>
+        </div>
+        <dl class="mac-workspace-services" aria-label="套餐包含">
+          <div><dt>Claude 账号</dt><dd>Ultra · 独享</dd></div>
+          <div><dt>网络环境</dt><dd>新加坡家庭宽带</dd></div>
+        </dl>
+        <div class="mac-workspace-handover">
+          <a href="#order-and-delivery">付款后 24 小时内交付 <span aria-hidden="true">→</span></a>
+          <ol role="list">
+          <li>确认付款</li>
+          <li>配置账号和设备</li>
+          <li>交付连接信息</li>
+          </ol>
+        </div>
+        <figcaption>远程工作台与交付流程示意</figcaption>
+      </figure>
+    </div>
+  </section>
+  <div class="mac-anchor-bar">
+    <nav class="wrap mac-anchor-links" aria-label="订阅页目录">
+      <a href="#plans">Ultra 套餐</a>
+      <a href="#configuration">套餐配置</a>
+      <a href="#remote-access">远程使用</a>
+      <a href="#order-and-delivery">下单与交付</a>
+      <a href="#billing">计费与服务</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+  <section class="mac-band" id="plans" tabindex="-1">
+    <div class="wrap">
+      <div class="mac-heading"><h3>Claude Ultra + Mac mini</h3><p>一份月付订阅包含 Claude Ultra、一台独享 Mac mini M6 和当地家庭宽带。</p></div>
+      <div class="mac-plan-grid">
+        <div class="subscription-plan">
+          <h4 class="label">月费合计</h4>
+          <p class="subscription-total"><span>人民币</span> <strong class="num">3,700</strong> <span>元 / 月</span></p>
+          <dl class="subscription-breakdown">
+            <div><dt>Claude Ultra</dt><dd class="num">2,800 元</dd></div>
+            <div><dt>Mac mini 租用及家庭宽带</dt><dd class="num">900 元</dd></div>
+          </dl>
+          <p class="subscription-note">账号封禁不在套餐保障范围内。</p>
+          <a class="btn btn-primary" href="#contact" data-topic="mac-mini">咨询开通 <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="mac-location">
+          <h4>设备托管地区</h4>
+          <p>Mac mini 与配套家庭宽带所在的地区。</p>
+          <ul class="subscription-regions" role="list">
+            <li class="mac-region mac-region-open">
+              <img class="mac-region-flag" src="/assets/flag-singapore.png" alt="" width="30" height="20"><strong>新加坡</strong>
+              <span class="region-status region-ready">可咨询开通</span>
+            </li>
+            <li class="mac-region">
+              <img class="mac-region-flag" src="/assets/flag-malaysia.png" alt="" width="30" height="20"><strong>马来西亚</strong>
+              <span class="region-status">搭建中</span>
+            </li>
+            <li class="mac-region">
+              <img class="mac-region-flag" src="/assets/flag-australia.png" alt="" width="30" height="20"><strong>澳大利亚</strong>
+              <span class="region-status">搭建中</span>
+            </li>
+          </ul>
+          <div class="mac-account-region">
+            <div><h4>Claude 账号归属地</h4><span class="region-status">开通前确认</span></div>
+            <p>指开通 Claude 账号并支付订阅费用的国家或地区。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="mac-band" id="configuration" tabindex="-1">
+    <div class="wrap">
+      <div class="mac-heading">
+        <h3>套餐包含什么</h3>
+        <p>设备、网络和账号配置随订阅一起交付。</p>
+      </div>
+      <div class="mac-hardware">
+        <div class="mac-hardware-copy">
+          <h4>租期内独享一台 Mac mini M6</h4>
+          <p>整机独享，配备 12 核 CPU 和 12 核 GPU。您可以在远程桌面上安装软件，断开连接后，也可以让任务留在 Mac mini 上继续运行。</p>
+        </div>
+        <figure class="mac-product">
+          <img src="/assets/mac-mini-product.webp" alt="青色与紫色灯光下的银色 Mac mini" width="1280" height="853" loading="lazy" decoding="async">
+        </figure>
+        <dl class="mac-specs" aria-label="设备配置">
+          <div><dt>Apple 芯片</dt><dd class="num">M6</dd></div>
+          <div><dt>统一内存</dt><dd class="num">16 GB</dd></div>
+          <div><dt>SSD 存储</dt><dd class="num">256 GB</dd></div>
+          <div><dt>整机独享</dt><dd class="num">1:1</dd></div>
+        </dl>
+      </div>
+      <ul class="mac-cards mac-config-cards" role="list">
+        <li><h4>新加坡家庭宽带</h4><p>托管的 Mac mini 使用新加坡当地家庭宽带联网。您通过 UU 远程即可连接到这台设备的 macOS 桌面。</p></li>
+        <li><h4>Claude Ultra 与 Claude Code</h4><p>交付时已配置 Claude Code。经 Anthropic 验证的 Ultra 账号不受五小时用量限制，仍适用每周额度及其他用量规则。</p></li>
+      </ul>
+      <p class="mac-reference-links">
+        <a href="https://www.apple.com/mac-mini/specs/">Apple Mac mini 技术规格</a>
+        <a href="https://support.claude.com/en/articles/17728952-what-is-the-ultra-plan">Anthropic Claude Ultra 用量说明</a>
+      </p>
+    </div>
+  </section>
+
+  <section class="mac-band" id="remote-access" tabindex="-1">
+    <div class="wrap">
+      <div class="mac-heading">
+        <h3>远程使用</h3>
+        <p>macOS 和 Claude Code 都运行在新加坡托管的 Mac mini 上。</p>
+      </div>
+
+      <div class="mac-platforms">
+        <div>
+          <h4>电脑、手机、平板都能连</h4>
+          <p>在自己的设备上打开 UU 远程客户端，按交付时提供的分步说明连接。</p>
+        </div>
+        <ul aria-label="支持的设备类型" role="list">
+          <li><span class="mac-platform-icon mac-icon-computer" aria-hidden="true"><i></i></span><strong>Windows / Mac</strong></li>
+          <li><span class="mac-platform-icon mac-icon-tablet" aria-hidden="true"><i></i></span><strong>平板</strong></li>
+          <li><span class="mac-platform-icon mac-icon-phone" aria-hidden="true"><i></i></span><strong>手机</strong></li>
+        </ul>
+      </div>
+      <div class="mac-route">
+        <h4>从您的设备连到 Claude</h4>
+        <ol class="mac-connection" role="list">
+          <li><strong>您的设备</strong><span>打开 UU 远程</span></li>
+          <li><strong>Mac mini M6</strong><span>连上独享的 macOS 桌面</span></li>
+          <li><strong>新加坡家宽</strong><span>Mac mini 通过当地家宽联网</span></li>
+          <li><strong>Claude Ultra</strong><span>使用已配置的 Claude Code</span></li>
+        </ol>
+      </div>
+      <ol class="mac-cards">
+        <li><h4>在您的设备上</h4><p>用支持 UU 远程客户端的 Windows、Mac、手机或平板登录自己的 UU 账号。</p></li>
+        <li><h4>交付时</h4><p>我们将 Mac mini 关联至您的 UU 远程账号，并提供连接说明、macOS 管理员账号和初始密码。</p></li>
+        <li><h4>连接后</h4><p>在 UU 远程里打开 Mac mini，设置自己的 macOS 密码，然后使用已配置的 Claude Code。</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="mac-band" id="order-and-delivery" tabindex="-1">
+    <div class="wrap">
+      <div class="mac-heading"><h3>从咨询到首次连接</h3></div>
+      <ol class="mac-cards mac-order">
+        <li><h4>确认套餐</h4><p>提交订阅咨询。我们会确认新加坡方案和您用于连接的 UU 远程账号。</p></li>
+        <li><h4>安排付款</h4><p>由团队与您确认订单、付款方式及适用的租用条款。</p></li>
+        <li><h4>接收交付</h4><p>付款成功后 24 小时内交付连接说明、管理员账号及初始密码，并配好 Claude Code。</p></li>
+        <li><h4>远程使用</h4><p>通过 UU 远程打开这台 Mac mini，使用 macOS 和 Claude Code。</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="mac-band" id="billing" tabindex="-1">
+    <div class="wrap">
+      <div class="mac-heading"><h3>计费与服务安排</h3></div>
+      <ul class="mac-cards">
+        <li><h4>月付与续费</h4><p>总价人民币 3,700 元／月，包含 Claude Ultra 2,800 元和 Mac mini 租用及家宽 900 元。账期起算日、续费方式及付款细节在开通前确认。</p></li>
+        <li><h4>取消、退款和售后</h4><p>开通前确认取消和退款条件，以及设备、网络或交付异常时的报障与处理方式。</p></li>
+        <li><h4>维护与退租数据</h4><p>开通前确认运维访问方式、远程隐私设置，以及退租前如何备份和清理数据。</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="mac-band" id="faq" tabindex="-1">
+    <div class="wrap">
+      <div class="mac-heading"><h3>常见问题</h3></div>
+      <div class="mac-faq">
+        <details>
+          <summary>月费里包含哪些费用？</summary>
+          <p>Claude Ultra 为每月 2,800 元，独享 Mac mini 和新加坡家宽为每月 900 元，合计人民币 3,700 元／月。</p>
+        </details>
+        <details>
+          <summary>Claude Ultra 的使用额度是怎样的？</summary>
+          <p>经 Anthropic 验证的 Ultra 账号不受五小时用量限制，仍适用每周额度及 Anthropic 的其他使用规则。</p>
+        </details>
+        <details>
+          <summary>租到的 Mac mini 是什么配置？</summary>
+          <p>一台部署在新加坡、配当地家宽的 Mac mini M6，16GB 统一内存与 256GB SSD，租期内整机供您使用。</p>
+        </details>
+        <details>
+          <summary>怎样连接并开始使用？</summary>
+          <p>交付时设备会关联到您的 UU 远程账号。我们会提供连接说明、管理员账号和初始密码，Claude Code 已配置好。</p>
+        </details>
+        <details>
+          <summary>哪些设备可以远程连接？</summary>
+          <p>支持相应 UU 远程客户端的 Windows、Mac、手机和平板均可连接。会话运行在新加坡的 Mac mini 上。</p>
+        </details>
+        <details>
+          <summary>付款后多久能使用？</summary>
+          <p>付款成功后 24 小时内交付。账期从何时起算、如何续费，会在开通前确认。</p>
+        </details>
+        <details>
+          <summary>Claude 账号被封禁怎么办？</summary>
+          <p>账号封禁不在套餐保障范围内。Claude Ultra 的账号访问与使用额度由 Anthropic 决定。</p>
+        </details>
+        <details>
+          <summary>怎样续费、退款或报修？</summary>
+          <p>续费、取消、退款的约定及设备、网络或交付异常的报障方式，会在开通前与您确认。</p>
+        </details>
+        <details>
+          <summary>远程隐私和退租数据如何处理？</summary>
+          <p>交付时提供 macOS 管理员账号，连接后可设置自己的密码。远程隐私设置、维护访问及退租数据处理方式在开通前确认。</p>
+        </details>
+        <details>
+          <summary>马来西亚或澳大利亚可以订阅吗？</summary>
+          <p>目前提供新加坡环境。马来西亚和澳大利亚仍在搭建中。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="mac-band">
+    <div class="wrap">
+      <div class="mac-enquiry">
+        <div><h3>准备开通？</h3><p>告诉我们您的使用场景，我们会与您确认订单和交付安排。</p></div>
+        <a class="btn btn-primary" href="#contact" data-topic="mac-mini">咨询开通 <span aria-hidden="true">→</span></a>
+      </div>
+      <a class="mac-back-top" href="#mac-mini">返回订阅页顶部 <span aria-hidden="true">↑</span></a>
+    </div>
+  </section>
+</div>
+</section>
+
+<section class="fp-sec contact-sec" id="contact" data-name="联系">
+  <canvas id="wave"></canvas>
+  <div class="wrap">
+    <div class="contact" data-fx>
+      <div>
+        <div class="eyebrow label"><span data-scramble>联系我们</span></div>
+        <h2>准备好让 <span class="grad">AI 为业务创造价值</span>了吗？</h2>
+        <p class="sub">欢迎告诉我们您遇到的业务难题。我们会联系您，一起讨论 AI 可以发挥作用的地方。</p>
+        <div class="info">
+          <div><span class="lbl">电子邮箱</span><a href="mailto:info@zbaotech.com">info@zbaotech.com</a></div>
+          <div><span class="lbl">地点</span>新加坡</div>
+        </div>
+      </div>
+      <form id="form">
+        <input type="text" id="name" placeholder="姓名" aria-label="姓名" required>
+        <input type="email" id="email" placeholder="工作邮箱" aria-label="工作邮箱" required>
+        <input type="text" id="company" placeholder="公司" aria-label="公司">
+        <select id="topic" aria-label="咨询主题">
+          <option value="ai-consulting">咨询</option><option value="agent-development">开发</option><option value="model-access">模型</option><option value="deployment">部署</option><option value="mac-mini">Mac mini 订阅</option><option value="other">其他</option>
+        </select>
+        <textarea id="msg" placeholder="请描述您的需求" aria-label="请描述您的需求" required></textarea>
+        <button class="btn btn-primary" type="submit" style="justify-content:center">预约咨询 →</button>
+      </form>
+    </div>
+    <footer data-fx>
+      <div>
+        <a href="#top" class="logo">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><g class="lz"><path d="M20 12 H52 V24 H12 V20 Z" fill="#3ee6ff"/><path d="M36 24 H52 L28 40 H12 Z" fill="url(#lgm)"/><path d="M12 40 H52 V44 L44 52 H12 Z" fill="#8b5cff"/></g></svg>
+          <span>ZBAOTECH</span>
+        </a>
+        <div>© <span id="yr"></span> ZBAOTECH PTE. LTD.<br>新加坡</div>
+      </div>
+      <div><h6>服务</h6><ul><li><a href="#ai-consulting">咨询</a></li><li><a href="#agent-development">开发</a></li><li><a href="#model-access">模型</a></li><li><a href="#deployment">部署</a></li></ul></div>
+      <div><h6>了解更多</h6><ul><li><a href="#usecases">应用场景</a></li><li><a href="#architecture">智能体架构</a></li><li><a href="#process">合作流程</a></li></ul></div>
+      <div><h6>联系</h6><ul><li><a href="mailto:info@zbaotech.com">info@zbaotech.com</a></li><li><a href="#trust">安全与可信</a></li></ul></div>
+    </footer>
+  </div>
+</section>
+
+</main>
+
+<script src="/assets/service-nav.js"></script>
+<script src="/assets/home.js"></script>
+</body>
+</html>

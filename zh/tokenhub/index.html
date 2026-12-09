@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TokenHub｜企业级大模型接入与调度平台｜ZBAOTECH</title>
+  <meta name="description" content="用一个 API 接入 Claude、GPT、AWS Bedrock、DeepSeek、GLM 和 Kimi。TokenHub 提供智能路由、故障切换、用量审计和统一计费。">
+  <meta name="theme-color" content="#05070d">
+  <link rel="canonical" href="https://www.zbaotech.com/zh/tokenhub/">
+  <link rel="alternate" hreflang="en" href="https://www.zbaotech.com/tokenhub/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://www.zbaotech.com/zh/tokenhub/">
+  <link rel="alternate" hreflang="x-default" href="https://www.zbaotech.com/tokenhub/">
+  <link rel="icon" href="/assets/brand.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/tokenhub.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">跳至内容</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="/zh/" class="brand" aria-label="ZBAOTECH 首页"><img src="/assets/brand.svg" alt="" width="28" height="28">ZBAOTECH</a>
+      <nav class="nav-links" id="links" aria-label="业务服务">
+        <a href="/zh/#ai-consulting">咨询</a>
+        <a href="/zh/#agent-development">开发</a>
+        <a href="/zh/#model-access" aria-current="true">模型</a>
+        <a href="/zh/#deployment">部署</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="/tokenhub/" class="lang-link" hreflang="en" lang="en">English</a>
+        <button class="menu-btn" id="menu" type="button" aria-label="导航菜单" aria-controls="links" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="wrap hero">
+      <div>
+        <p class="eyebrow">TokenHub</p>
+        <h1>一个接口，<span class="grad">调度全球大模型</span></h1>
+        <p class="lead">让应用与智能体统一接入 Claude、GPT、AWS Bedrock、DeepSeek、GLM 和 Kimi。通过 TokenHub 按任务调度模型，在通道故障时自动切换，并统一管理用量与账单。</p>
+        <div class="actions">
+          <a href="#trial" class="btn btn-primary">申请免费测试额度</a>
+          <a href="#models" class="btn btn-ghost">查看支持模型</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <figcaption>请求如何流转</figcaption>
+        <div class="api-source"><strong>您的业务</strong><span>应用 · 智能体 · 内部工具 · 数据管线</span></div>
+        <span class="connector" aria-hidden="true"></span>
+        <div class="api-gateway"><strong>TokenHub 统一网关</strong><span>兼容 OpenAI 和 Anthropic API</span></div>
+        <span class="connector" aria-hidden="true"></span>
+        <ul class="model-list" aria-label="模型与云服务">
+          <li>Claude</li><li>GPT</li><li>AWS Bedrock</li><li>DeepSeek</li><li>GLM</li><li>Kimi</li>
+        </ul>
+      </figure>
+    </section>
+
+    <nav class="wrap product-nav" aria-label="TokenHub">
+      <a href="#models">支持模型</a>
+      <a href="#capabilities">核心能力</a>
+      <a href="#plans">合作方案</a>
+    </nav>
+
+    <section class="band" id="overview">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>一次接入，调用多家模型</h2>
+          <p>已有 OpenAI 或 Anthropic SDK 的应用，只需修改 <code>base_url</code> 即可接入 TokenHub。鉴权、限流、配额、用量审计与账单统一管理。</p>
+        </div>
+        <div class="grid grid-4">
+          <article class="panel"><h3>简化接入维护</h3><p>将分散的 SDK 配置、鉴权和计费流程集中到同一个网关。</p></article>
+          <article class="panel"><h3>应对网络与区域波动</h3><p>通过区域接入点与多条上游通道，降低网络波动和区域可用性问题带来的影响。</p></article>
+          <article class="panel"><h3>自动故障切换</h3><p>供应商限流或服务异常时，将流量切换到健康通道。</p></article>
+          <article class="panel"><h3>控制用量成本</h3><p>按任务选择模型，按项目追踪用量，便于管理 Token 开支。</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="models">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>国内外主流模型，一站接入</h2>
+          <p>通过统一网关调用国内外模型，也可按需接入更多开源和商用模型。</p>
+        </div>
+        <div class="table-scroll">
+          <table aria-label="TokenHub 支持模型">
+            <thead><tr><th scope="col">模型或服务</th><th scope="col">定位</th><th scope="col">典型场景</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Claude</th><td>国际 · 旗舰</td><td>代码生成、智能体、长文档分析</td></tr>
+              <tr><th scope="row">AWS Bedrock</th><td>国际 · 企业云</td><td>合规要求较高或需通过云厂商通道接入的企业负载</td></tr>
+              <tr><th scope="row">GPT</th><td>国际 · 通用</td><td>通用对话、多模态、工具调用</td></tr>
+              <tr><th scope="row">DeepSeek</th><td>国内 · 高性价比</td><td>推理、代码、大批量文本处理</td></tr>
+              <tr><th scope="row">GLM（智谱）</th><td>国内 · 通用</td><td>中文理解、知识问答、智能体</td></tr>
+              <tr><th scope="row">Kimi（月之暗面）</th><td>国内 · 长上下文</td><td>长文本阅读、资料整理、搜索增强</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note">可用模型版本以平台实时模型列表为准。</p>
+      </div>
+    </section>
+
+    <section class="band" id="capabilities">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">全球调度</p>
+          <h2>在上游通道异常时及时切换</h2>
+        </div>
+        <div class="grid grid-4">
+          <article class="panel"><h3>区域接入</h3><p>根据用户位置和线路质量选择接入点，缩短首个 Token 的等待时间。</p></article>
+          <article class="panel"><h3>上游负载均衡</h3><p>为同一模型配置多条上游通道，按实时成功率和延迟分配流量。</p></article>
+          <article class="panel"><h3>通道故障切换</h3><p>自动移除限流或异常通道，并把流量切换到健康通道。</p></article>
+          <article class="panel"><h3>跨模型兜底</h3><p>配置备用策略，当主模型不可用时切换到相近的替代模型。</p></article>
+        </div>
+        <div class="footprint">
+          <h3>节点区域示意</h3>
+          <ul class="regions"><li>北美</li><li>欧洲</li><li>新加坡</li><li>香港</li><li>中国大陆</li><li>东京</li></ul>
+          <p class="note">实际部署区域以服务说明为准。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="routing">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">按任务选模</p>
+          <h2>为每个请求选择合适的模型</h2>
+        </div>
+        <ol class="grid grid-4 steps">
+          <li class="panel"><h3>接收请求</h3><p>用统一格式接收文本、图片、文件和工具调用。</p></li>
+          <li class="panel"><h3>识别任务</h3><p>根据复杂度、上下文长度、语种和模态识别任务类型。</p></li>
+          <li class="panel"><h3>按策略路由</h3><p>根据客户设定的策略，在质量、延迟和成本之间选择模型。</p></li>
+          <li class="panel"><h3>统一返回</h3><p>以标准格式返回模型输出，支持流式响应。</p></li>
+        </ol>
+        <div class="routing-examples">
+          <h3>路由策略示例</h3>
+          <dl class="grid grid-2">
+            <div><dt>复杂代码与智能体任务</dt><dd>优先选用 Claude 等旗舰模型。</dd></div>
+            <div><dt>大批量摘要、分类与抽取</dt><dd>优先选用 DeepSeek 等高性价比模型。</dd></div>
+            <div><dt>超长文档阅读</dt><dd>选用 Kimi 等长上下文模型。</dd></div>
+            <div><dt>合规要求较高的企业负载</dt><dd>使用 AWS Bedrock 企业云通道。</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="reliability">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>为生产环境设计的稳定性</h2>
+          <p>网关采用多区域多活部署，配置冗余上游通道，并提供 7×24 小时监控与值守。</p>
+        </div>
+        <div class="grid grid-3">
+          <article class="panel"><h3>实时健康探测</h3><p>持续探测通道成功率、延迟与限流状态，自动移除异常通道。</p></article>
+          <article class="panel"><h3>全链路可观测</h3><p>逐次追踪调用的模型、通道、耗时、Token 用量与错误原因。</p></article>
+          <article class="panel"><h3>容量预留</h3><p>企业客户可预留专属并发和配额，保障高峰期的可用容量。</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="cost">
+      <div class="wrap">
+        <div class="section-head"><h2>更好地管控成本与账单</h2></div>
+        <div class="table-scroll">
+          <table aria-label="直接接入供应商与使用 TokenHub 的对比">
+            <thead><tr><th scope="col">对比项</th><th scope="col">直接接入供应商</th><th scope="col">TokenHub</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">接入与维护</th><td>逐家开发、逐家维护</td><td>一套兼容接口覆盖多家供应商</td></tr>
+              <tr><th scope="row">计费</th><td>按各供应商费率计费</td><td>按所选方案与用量计费</td></tr>
+              <tr><th scope="row">模型选择</th><td>由您的团队开发和维护选模逻辑</td><td>按策略将简单任务交给成本较低的模型</td></tr>
+              <tr><th scope="row">账单与对账</th><td>分别出账，可能涉及多个币种</td><td>统一人民币或美元账单，按项目提供明细</td></tr>
+              <tr><th scope="row">故障应对</th><td>由您的团队自行配置冗余</td><td>通道自动切换，可配置跨模型兜底</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note">例如，可将 60% 的简单任务路由给性价比更高的模型。实际节省取决于任务分布和用量实测。</p>
+      </div>
+    </section>
+
+    <section class="band" id="team">
+      <div class="wrap">
+        <div class="section-head"><h2>TokenHub 背后的团队</h2></div>
+        <div class="grid grid-2">
+          <article class="panel">
+            <h3>刘明烁</h3>
+            <p class="role">TokenHub 创始人</p>
+            <p>曾在百度任职十年，担任百度凤巢搜索广告系统的人工智能算法负责人，长期处理大规模在线系统的高并发、低延迟和成本优化问题。</p>
+          </article>
+          <article class="panel">
+            <h3>技术方向</h3>
+            <ul><li>大规模分布式系统</li><li>模型评测、路由策略与推理优化</li><li>跨境网络、多区域部署与站点可靠性工程</li><li>数据安全与合规</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="plans">
+      <div class="wrap">
+        <div class="section-head"><h2>按业务规模选择合作方式</h2></div>
+        <div class="grid grid-3">
+          <article class="panel">
+            <h3>按量付费</h3><p class="fit">适合试用与中小规模业务</p>
+            <ul><li>按实际使用的 Token 结算</li><li>预充值，实时查看余额</li><li>可调用平台开放的模型</li></ul>
+          </article>
+          <article class="panel featured">
+            <h3>企业套餐</h3><p class="fit">适合月度用量稳定的业务</p>
+            <ul><li>承诺月度用量可享阶梯价格</li><li>提供专属并发与配额</li><li>专人提供技术支持与对账服务</li></ul>
+          </article>
+          <article class="panel">
+            <h3>私有化部署或专线</h3><p class="fit">适合大型企业与合规要求较高的场景</p>
+            <ul><li>独立部署网关或提供专属通道</li><li>定制路由与数据策略</li><li>通过合同约定服务等级（SLA）</li></ul>
+          </article>
+        </div>
+        <p class="note">具体价格、折扣和服务承诺以双方签署的服务协议为准。</p>
+      </div>
+    </section>
+
+    <section class="band" id="trial">
+      <div class="wrap">
+        <div class="closing">
+          <p class="eyebrow">TokenHub 试用</p>
+          <h2>用真实业务请求验证效果</h2>
+          <p>欢迎申请免费测试额度，用您的业务流量验证模型效果、响应延迟和 Token 成本。</p>
+          <div class="actions"><a class="btn btn-primary" href="mailto:info@zbaotech.com?subject=TokenHub%20%E6%B5%8B%E8%AF%95%E9%A2%9D%E5%BA%A6%E7%94%B3%E8%AF%B7">发送邮件申请</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="wrap">
+      <a href="/zh/">ZBAOTECH PTE. LTD.</a>
+      <a href="mailto:info@zbaotech.com">info@zbaotech.com</a>
+      <a href="/tokenhub/" hreflang="en" lang="en">English</a>
+    </div>
+  </footer>
+  <script src="/assets/service-nav.js"></script>
+</body>
+</html>
