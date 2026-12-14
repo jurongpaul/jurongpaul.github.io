@@ -587,7 +587,7 @@ $('#form').addEventListener('submit', event => {
   const body = chinese
     ? `姓名：${name}\n邮箱：${email}\n公司：${company}\n服务：${service}\n\n${message}`
     : `Name: ${name}\nEmail: ${email}\nCompany: ${company}\nService: ${service}\n\n${message}`;
-  location.href = `mailto:info@zbaotech.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  location.href = `mailto:paul@zbaotech.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 });
 
 /* ---------- terminal ---------- */
